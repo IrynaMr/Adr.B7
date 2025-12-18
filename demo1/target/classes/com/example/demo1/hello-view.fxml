@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="600.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <HBox prefHeight="100.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <children>
+            <Button fx:id="btnAdd" mnemonicParsing="false" onAction="#openNewWindow" prefHeight="40.0" prefWidth="140.0" text="Добавити ">
+               <HBox.margin>
+                  <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+               </HBox.margin>
+            </Button>
+            <Button fx:id="btnEdit" mnemonicParsing="false" onAction="#openNewWindow" prefHeight="40.0" prefWidth="140.0" text="Редагувати">
+               <HBox.margin>
+                  <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+               </HBox.margin>
+            </Button>
+            <Button fx:id="btnDelete" mnemonicParsing="false" onAction="#deleteRecord" prefHeight="40.0" prefWidth="140.0" text="Видалити">
+               <HBox.margin>
+                  <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+               </HBox.margin>
+            </Button>
+         </children></HBox>
+      <AnchorPane prefHeight="100.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="30.0" right="30.0" />
+         </VBox.margin>
+         <children>
+            <TextField fx:id="txtSearch" layoutX="14.0" layoutY="16.0" prefHeight="40.0" prefWidth="310.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="230.0" />
+            <Button fx:id="btnSearch" layoutX="322.0" layoutY="16.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="140.0" text="Пошук" AnchorPane.rightAnchor="38.0" />
+         </children></AnchorPane>
+      <AnchorPane prefHeight="300.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="30.0" right="30.0" />
+         </VBox.margin>
+         <children>
+            <TableView fx:id="tableAddressBook" layoutY="2.0" prefHeight="300.0" prefWidth="500.0" stylesheets="@my.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+              <columns>
+                <TableColumn fx:id="columnPIP" prefWidth="75.0" text="ПІП" />
+                <TableColumn fx:id="columnPHONE" prefWidth="75.0" text="Телефон" />
+              </columns>
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
+            </TableView>
+         </children></AnchorPane>
+      <AnchorPane fx:id="btnExit" prefHeight="100.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="30.0" right="30.0" />
+         </VBox.margin>
+         <children>
+            <Label fx:id="labelCount" layoutY="34.0" text="Кількість записів:" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" />
+            <Button fx:id="btnSearch" layoutX="308.0" layoutY="4.0" mnemonicParsing="false" onAction="#openNewWindowOtherLabs" prefHeight="30.0" prefWidth="80.0" text="Other labs">
+               <padding>
+                  <Insets right="3.0" />
+               </padding></Button>
+            <Button fx:id="btnAudioPlayer" layoutX="412.0" layoutY="4.0" mnemonicParsing="false" onAction="#openAudioPlayerWindow" prefHeight="30.0" prefWidth="80.0" text="AudioPlayer">
+               <padding>
+                  <Insets right="3.0" />
+               </padding></Button>
+            <Button fx:id="btnTest" layoutX="7.0" layoutY="4.0" mnemonicParsing="false" onAction="#openTest" prefHeight="30.0" prefWidth="80.0" text="Тест" AnchorPane.bottomAnchor="38.0" AnchorPane.leftAnchor="7.0">
+               <padding>
+                  <Insets right="3.0" />
+               </padding></Button>
+            <Button fx:id="btnDateP" layoutX="112.0" layoutY="4.0" mnemonicParsing="false" onAction="#openNewWindowDateP" prefHeight="30.0" prefWidth="80.0" text="DatePicker">
+               <padding>
+                  <Insets right="3.0" />
+               </padding></Button>
+            <Button fx:id="btnOpenFileChooser" layoutX="210.0" layoutY="4.0" mnemonicParsing="false" onAction="#openFileChooserWindow" prefHeight="30.0" prefWidth="80.0" text="Image">
+               <padding>
+                  <Insets right="3.0" />
+               </padding></Button>
+            <Button fx:id="btnVideoPlayer" layoutX="224.0" layoutY="43.0" mnemonicParsing="false" onAction="#openVideoPlayerWindow" text="Video" />
+         </children></AnchorPane>
+   </children>
+</VBox>

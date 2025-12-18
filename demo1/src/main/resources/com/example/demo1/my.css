@@ -1,0 +1,114 @@
+.button {
+    -fx-background-color: linear-gradient(to bottom, #ffc0cb, #f8a5c2);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4, 0, 0, 1);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #f8a5c2, #f3a6bd);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #f3a6bd, #f78fb3);
+}
+
+.text-field {
+    -fx-background-radius: 6;
+    -fx-background-color: #ffe0eb;
+    -fx-text-fill: #333;
+    -fx-border-color: #f8a5c2;
+    -fx-border-radius: 6;
+    -fx-padding: 5 10 5 10;
+}
+
+.text-field:focused {
+    -fx-border-color: #f78fb3;
+    -fx-effect: dropshadow(gaussian, #f8a5c2, 5, 0, 0, 0);
+}
+
+.table-view {
+    -fx-background-color: #ffe0eb;
+    -fx-border-color: #f8a5c2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-table-cell-border-color: transparent;
+    -fx-text-fill: #333;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #ffc0cb, #f8a5c2);
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header,
+.table-view .table-column {
+    -fx-text-fill: #333;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #ffd6e5;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #ffe0eb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #f8a5c2;
+    -fx-text-fill: black;
+}
+
+#btnCancel {
+    -fx-background-color: linear-gradient(to bottom, #ff6b81, #e55065);
+    -fx-text-fill: black;
+}
+
+#btnCancel:hover {
+    -fx-background-color: linear-gradient(to bottom, #ff8fa3, #e55065);
+}
+
+#btnCancel:pressed {
+    -fx-background-color: #d7385e;
+}
+
+
+#btnOk {
+    -fx-background-color: linear-gradient(to bottom, #f78fb3, #f05486);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4, 0, 0, 1);
+}
+
+#btnOk:hover {
+    -fx-background-color: linear-gradient(to bottom, #f8a5c2, #f36a9c);
+}
+
+#btnOk:pressed {
+    -fx-background-color: linear-gradient(to bottom, #f05486, #d94d76);
+}
+#btnChoose {
+    -fx-background-color: linear-gradient(to bottom, #ffd6e5, #f8a5c2);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4, 0, 0, 1);
+}
+
+#btnChoose:hover {
+    -fx-background-color: linear-gradient(to bottom, #ffc0cb, #f3a6bd);
+}
+
+#btnChoose:pressed {
+    -fx-background-color: linear-gradient(to bottom, #f3a6bd, #f78fb3);
+}

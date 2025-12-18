@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane id="dialogRoot"
+            prefHeight="150.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.demo1.EditController">
+
+   <left>
+      <VBox BorderPane.alignment="CENTER">
+         <children>
+            <Label text="ПІП">
+               <VBox.margin>
+                  <Insets top="10" bottom="10" left="10" right="10"/>
+               </VBox.margin>
+            </Label>
+
+            <Label text="Телефон">
+               <VBox.margin>
+                  <Insets top="10" bottom="10" left="10" right="10"/>
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+   </left>
+
+   <center>
+      <VBox BorderPane.alignment="CENTER">
+         <children>
+            <TextField fx:id="txtPIP">
+               <VBox.margin>
+                  <Insets top="10" bottom="10" left="10" right="10"/>
+               </VBox.margin>
+            </TextField>
+
+            <TextField fx:id="txtPHONE">
+               <VBox.margin>
+                  <Insets top="10" bottom="10" left="10" right="10"/>
+               </VBox.margin>
+            </TextField>
+         </children>
+      </VBox>
+   </center>
+
+   <right>
+      <VBox BorderPane.alignment="CENTER" stylesheets="@my.css">
+         <children>
+
+            <Button text="Ок" onAction="#actionSave">
+               <VBox.margin>
+                  <Insets top="10" bottom="10" left="10" right="10"/>
+               </VBox.margin>
+            </Button>
+
+            <Button text="Відміна" onAction="#actionClose">
+               <VBox.margin>
+                  <Insets top="10" bottom="10" left="10" right="10"/>
+               </VBox.margin>
+            </Button>
+
+         </children>
+      </VBox>
+   </right>
+
+</BorderPane>
